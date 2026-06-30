@@ -1,0 +1,24 @@
+canonical_identifier: bkk:krp/KR5d0089/krp/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 玄宗直指萬法同歸
+  edition:
+    short: krp
+  base_edition: HFL
+  date: '2015-08-29 02:03:35.635095'
+  source:
+    repository: kanripo
+    path: KR5d0089/KR5d0089_000.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+hash: sha256:3ec14a32ea64b120c1171b04f34d6042d37ab7ae04c8af2e86ac27a090855372
